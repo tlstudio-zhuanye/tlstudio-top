@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>星河 NEWWORK — TLSTUDIO 我的世界服务器 · 火热开荒中</title>
-<meta name="description" content="TLSTUDIO 旗下星河 NEWWORK 我的世界服务器：原版生存、友好生电、无规则/空岛/枪战/航天玩法、长期开服永不换档、无正版验证也能畅玩。进服地址 mc.tlstudio.top，皮肤站 skin.tlstudio.top，官方群 1130934610。">
-<meta name="keywords" content="星河NEWWORK,我的世界服务器,MC服务器,tlstudio,TLSTUDIO,我的世界皮肤站,mc.tlstudio.top">
+<meta name="description" content="TLSTUDIO 旗下星河 NEWWORK 我的世界服务器：原版生存、友好生电、无规则/空岛/枪战/航天玩法、长期开服永不换档、无正版验证也能畅玩。进服地址 mc.tlstudio.top，皮肤站 skin.tlstudio.top（副站 skin.tps.homes），官方群 1130934610。">
+<meta name="keywords" content="星河NEWWORK,我的世界服务器,MC服务器,tlstudio,TLSTUDIO,我的世界皮肤站,mc.tlstudio.top,skin.tlstudio.top,skin.tps.homes">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="星河 NEWWORK · TLSTUDIO">
@@ -574,6 +574,8 @@ ul,ol{padding:0;list-style:none}
 .group__hint{margin-top:8px;font-size:12.5px;color:var(--ink-3)}
 .group__side{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .group__side .note{font-size:12px;color:var(--ink-4);letter-spacing:.02em}
+.group__side a.note{border-bottom:1px solid var(--line-2);padding-bottom:1px;transition:color .4s var(--ease),border-color .4s var(--ease)}
+.group__side a.note:hover{color:var(--ink-2);border-color:var(--ink-4)}
 
 /* ---------------------------------------------------------- 原则 */
 .principles{display:grid;gap:clamp(26px,3.8vw,44px)}
@@ -1004,20 +1006,20 @@ ul,ol{padding:0;list-style:none}
         </div>
       </div>
 
-      <a class="group reveal" href="https://skin.tlstudio.top" target="_blank" rel="noopener" style="text-decoration:none">
+      <div class="group reveal">
         <div>
           <p class="group__label">我的世界皮肤站</p>
-          <p class="group__num"><span class="tnum">skin.tlstudio.top</span></p>
-          <p class="group__hint">上传和更换正版皮肤，用的是你自己的账号，不用再折腾外网皮肤站。</p>
+          <p class="group__num"><a href="https://skin.tlstudio.top" target="_blank" rel="noopener" class="tnum">skin.tlstudio.top</a></p>
+          <p class="group__hint">上传和更换正版皮肤，用的是你自己的账号，不用再折腾外网皮肤站。主站连不上就走副站 <a href="https://skin.tps.homes" target="_blank" rel="noopener" class="tnum">skin.tps.homes</a>，同一个站，账号通用。</p>
         </div>
         <div class="group__side">
-          <span class="btn-dark">
+          <a class="btn-dark" href="https://skin.tlstudio.top" target="_blank" rel="noopener">
             <span>前往皮肤站</span>
             <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-          </span>
-          <span class="note">支持正版 / 非正版玩家</span>
+          </a>
+          <a class="note" href="https://skin.tps.homes" target="_blank" rel="noopener">副站：skin.tps.homes</a>
         </div>
-      </a>
+      </div>
     </div>
   </section>
 
