@@ -716,7 +716,8 @@
     @keyframes spin { to { transform: translateY(.125em) rotate(360deg); } }
 
     /* ============================================================ 04 管理组 */
-    .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .team-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .team-grid .team-card { width: calc((100% - 20px) / 3); }
     .team-card { padding: clamp(16px, 2.2vw, 22px); display: flex; flex-direction: column; align-items: flex-start; }
     .team-card__avatar {
       width: 76px; height: 76px; border-radius: 50%; padding: 3px;
@@ -1017,7 +1018,7 @@
       .menu-btn { display: grid; }
       .brand { margin-right: auto; }
       .head-actions { margin-left: 0; }
-      .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .team-grid .team-card { width: calc((100% - 10px) / 2); }
     }
     @media (min-width: 1081px) { .nav-drawer { display: none; } }
     @media (max-width: 980px) {
@@ -1049,7 +1050,7 @@
       .sec-head { grid-template-columns: 30px minmax(0, 1fr); gap: 12px; margin-bottom: 18px; }
       .sec-note { grid-column: 2 / 3; margin-top: 2px; }
       .features { grid-template-columns: 1fr; gap: 8px; }
-      .team-grid { grid-template-columns: 1fr; }
+      .team-grid .team-card { width: 100%; }
       .foot-top { grid-template-columns: 1fr; gap: 26px; }
       .btn-dark, .ghost { min-height: 44px; }
       .addr-btn { min-height: 32px; }
